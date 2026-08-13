@@ -1,0 +1,14 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# VSCode
+.vscode/
+
+# Logs/env
+.env
+*.log
